@@ -2,7 +2,7 @@
 
 Project developed to solve a classification problem.
 
-\<p align="center">   \<img width="800" height="500" src="[https://user-images.githubusercontent.com/87772120/169603813-8f254444-71c4-4fd6-b49a-9796d8cc06b7.png](https://user-images.githubusercontent.com/87772120/169603813-8f254444-71c4-4fd6-b49a-9796d8cc06b7.png)"> \</p>
+\<p align="center">   \<img width="800" height="500" src="https://user-images.githubusercontent.com/87772120/169603813-8f254444-71c4-4fd6-b49a-9796d8cc06b7.png"> \</p>
 
 # APPLICATION OF DATA SCIENCE AND MACHINE LEARNING TECHNIQUES TO A CLASSIFICATION PROBLEM
 
