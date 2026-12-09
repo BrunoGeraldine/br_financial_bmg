@@ -2,7 +2,9 @@
 
 Project developed to solve a classification problem.
 
-\<p align="center">   \<img width="800" height="500" src="https://user-images.githubusercontent.com/87772120/169603813-8f254444-71c4-4fd6-b49a-9796d8cc06b7.png"> \</p>
+<p align="center">
+  <img width="800" height="500" src="https://user-images.githubusercontent.com/87772120/169603813-8f254444-71c4-4fd6-b49a-9796d8cc06b7.png">
+</p>
 
 # APPLICATION OF DATA SCIENCE AND MACHINE LEARNING TECHNIQUES TO A CLASSIFICATION PROBLEM
 
@@ -16,35 +18,37 @@ The project covered dataset analysis, exploratory data analysis (EDA), data visu
 
 Based on the results, the company is advised to pay particular attention to variables related to customers' income and debt-to-income ratio. The analysis revealed that customers with higher incomes tend to be more reliable payers. Similarly, customers who commit up to 25% of their monthly income to financing payments are more likely to meet their payment obligations than those who commit a higher percentage. These insights can help the company identify customers with a higher likelihood of successful repayment.
 
-\<p align="center">   \<img width="700" height="100" src="[https://user-images.githubusercontent.com/87772120/169604513-5479bc30-839e-4a1f-b120-f2ef124bbe4e.png](https://user-images.githubusercontent.com/87772120/169604513-5479bc30-839e-4a1f-b120-f2ef124bbe4e.png)"> \</p>
+<p align="center">
+  <img width="700" height="100" src="https://user-images.githubusercontent.com/87772120/169604513-5479bc30-839e-4a1f-b120-f2ef124bbe4e.png">
+</p>
 
 # Exploratory Data Analysis
 
 ## Dataset Dimensions
 
-\<p align="center">
-&#x20; \<img width="500" height="100" src="[https://user-images.githubusercontent.com/87772120/169609041-a46b33d1-828d-4ccc-a1ca-b7cb6e9ad0c6.png](https://user-images.githubusercontent.com/87772120/169609041-a46b33d1-828d-4ccc-a1ca-b7cb6e9ad0c6.png)">
-\</p>
+<p align="center">
+  <img width="500" height="100" src="https://user-images.githubusercontent.com/87772120/169609041-a46b33d1-828d-4ccc-a1ca-b7cb6e9ad0c6.png">
+</p>
 
 ## Descriptive Statistics
 
-\<p align="center">
-&#x20; \<img width="1000" height="500" src="[https://user-images.githubusercontent.com/87772120/169609224-8c4d2676-481d-470a-8ba2-ce0d99dda2c7.png](https://user-images.githubusercontent.com/87772120/169609224-8c4d2676-481d-470a-8ba2-ce0d99dda2c7.png)">
-\</p>
+<p align="center">
+  <img width="1000" height="500" src="https://user-images.githubusercontent.com/87772120/169609224-8c4d2676-481d-470a-8ba2-ce0d99dda2c7.png">
+</p>
 
 ## Correlation Between Categorical Variables
 
-\<p align="center">
-&#x20; \<img width="1000" height="500" src="[https://user-images.githubusercontent.com/87772120/169609511-57083293-24d7-4740-bed4-72ba77a31926.png](https://user-images.githubusercontent.com/87772120/169609511-57083293-24d7-4740-bed4-72ba77a31926.png)">
-\</p>
+<p align="center">
+  <img width="1000" height="500" src="https://user-images.githubusercontent.com/87772120/169609511-57083293-24d7-4740-bed4-72ba77a31926.png">
+</p>
 
 **The Spearman correlation analysis indicates that there is no statistically significant relationship between the categorical variables.**
 
 ## Insights
 
-\<p align="center">
-&#x20; \<img width="1000" height="500" src="[https://user-images.githubusercontent.com/87772120/169616382-128fdb5e-62c7-4619-9826-ef167d7197c3.png](https://user-images.githubusercontent.com/87772120/169616382-128fdb5e-62c7-4619-9826-ef167d7197c3.png)">
-\</p>
+<p align="center">
+  <img width="1000" height="500" src="https://user-images.githubusercontent.com/87772120/169616382-128fdb5e-62c7-4619-9826-ef167d7197c3.png">
+</p>
 
 **Regarding numerical variables, the analysis shows that customers with higher monthly incomes are more likely to be reliable payers than those with lower incomes. Furthermore, customers who commit up to 25% of their monthly income to financing payments tend to meet their payment obligations more consistently than those who commit a higher percentage.**
 
